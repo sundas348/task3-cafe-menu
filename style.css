@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  background-color: #fdf6ec;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+header {
+  background-color: #6b4226;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+}
+
+section {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #6b4226;
+}
+
+img {
+  max-width: 100%;
+}
+
+.item {
+  margin-bottom: 15px;
+}
+
+.price {
+  color: #b5541c;
+  font-weight: bold;
+}
+
+hr {
+  width: 600px;
+}
+
+footer {
+  background-color: #6b4226;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
